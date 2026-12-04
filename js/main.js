@@ -89,6 +89,88 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  // --- Listen Buttons (Web Speech API) ---
+  var synth = window.speechSynthesis;
+  var spanishVoice = null;
+
+  function loadVoices() {
+    var voices = synth.getVoices();
+    for (var i = 0; i < voices.length; i++) {
+      if (voices[i].lang.startsWith('es')) {
+        spanishVoice = voices[i];
+        break;
+      }
+    }
+  }
+
+  // Chrome loads voices async — need this event
+  loadVoices();
+  if (synth.onvoiceschanged !== undefined) {
+    synth.onvoiceschanged = loadVoices;
+  }
+
+  // Chrome cuts off text >~300 chars — split into chunks
+  function speakText(text, btn) {
+    var sentences = text.match(/[^.!?]+[.!?]+/g) || [text];
+    var chunks = [];
+    var current = '';
+
+    for (var i = 0; i < sentences.length; i++) {
+      if ((current + sentences[i]).length > 200) {
+        if (current) chunks.push(current.trim());
+        current = sentences[i];
+      } else {
+        current += sentences[i];
+      }
+    }
+    if (current) chunks.push(current.trim());
+
+    var index = 0;
+
+    function speakNext() {
+      if (index >= chunks.length) {
+        btn.querySelector('img').style.opacity = '1';
+        return;
+      }
+      var utterance = new SpeechSynthesisUtterance(chunks[index]);
+      utterance.lang = 'es-ES';
+      utterance.rate = 0.95;
+      if (spanishVoice) utterance.voice = spanishVoice;
+      utterance.onend = function () {
+        index++;
+        speakNext();
+      };
+      utterance.onerror = function () {
+        btn.querySelector('img').style.opacity = '1';
+      };
+      synth.speak(utterance);
+    }
+
+    speakNext();
+  }
+
+  document.querySelectorAll('.btn-listen').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (synth.speaking) {
+        synth.cancel();
+        btn.querySelector('img').style.opacity = '1';
+        return;
+      }
+
+      var section = btn.closest('section');
+      if (!section) return;
+
+      var text = section.textContent
+        .replace(/Escuchar/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+      synth.cancel();
+      btn.querySelector('img').style.opacity = '0.4';
+      speakText(text, btn);
+    });
+  });
+
   // --- Contact Form (prevent default, show alert) ---
   var form = document.querySelector('.formulario form');
   if (form) {
