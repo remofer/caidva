@@ -92,6 +92,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // --- Listen Buttons (Web Speech API) ---
   var synth = window.speechSynthesis;
   var spanishVoice = null;
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
 
   function loadVoices() {
     var voices = synth.getVoices();
@@ -103,18 +104,33 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
-  // Chrome loads voices async — need this event
   loadVoices();
   if (synth.onvoiceschanged !== undefined) {
     synth.onvoiceschanged = loadVoices;
   }
 
-  // Chrome cuts off text >~300 chars — split into chunks
-  function speakText(text, btn) {
+  // Chrome cuts off long text — split into chunks and chain via onend
+  // iOS: speak full text in one utterance (chained speaks fail)
+  function speakSection(text, btn) {
+    if (isIOS) {
+      var utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'es-ES';
+      utterance.rate = 0.95;
+      if (spanishVoice) utterance.voice = spanishVoice;
+      utterance.onend = function () {
+        btn.querySelector('img').style.opacity = '1';
+      };
+      utterance.onerror = function () {
+        btn.querySelector('img').style.opacity = '1';
+      };
+      synth.speak(utterance);
+      return;
+    }
+
+    // Desktop: chunk for Chrome compatibility
     var sentences = text.match(/[^.!?]+[.!?]+/g) || [text];
     var chunks = [];
     var current = '';
-
     for (var i = 0; i < sentences.length; i++) {
       if ((current + sentences[i]).length > 200) {
         if (current) chunks.push(current.trim());
@@ -126,26 +142,19 @@ document.addEventListener('DOMContentLoaded', function () {
     if (current) chunks.push(current.trim());
 
     var index = 0;
-
     function speakNext() {
       if (index >= chunks.length) {
         btn.querySelector('img').style.opacity = '1';
         return;
       }
-      var utterance = new SpeechSynthesisUtterance(chunks[index]);
-      utterance.lang = 'es-ES';
-      utterance.rate = 0.95;
-      if (spanishVoice) utterance.voice = spanishVoice;
-      utterance.onend = function () {
-        index++;
-        speakNext();
-      };
-      utterance.onerror = function () {
-        btn.querySelector('img').style.opacity = '1';
-      };
-      synth.speak(utterance);
+      var utt = new SpeechSynthesisUtterance(chunks[index]);
+      utt.lang = 'es-ES';
+      utt.rate = 0.95;
+      if (spanishVoice) utt.voice = spanishVoice;
+      utt.onend = function () { index++; speakNext(); };
+      utt.onerror = function () { btn.querySelector('img').style.opacity = '1'; };
+      synth.speak(utt);
     }
-
     speakNext();
   }
 
@@ -165,9 +174,10 @@ document.addEventListener('DOMContentLoaded', function () {
         .replace(/\s+/g, ' ')
         .trim();
 
-      synth.cancel();
+      // iOS needs speak() directly in click — no cancel() before
+      if (!isIOS) synth.cancel();
       btn.querySelector('img').style.opacity = '0.4';
-      speakText(text, btn);
+      speakSection(text, btn);
     });
   });
 
