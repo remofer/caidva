@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CAIDVA - Centro de Atención Integral para la Persona con Discapacidad Visual de Anzoátegui. Educación especial, formación y actividades de inclusión.">
+  <title>CAIDVA — Atención integral para la persona con discapacidad visual</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ======== HEADER ======== -->
+  <header class="header" role="banner">
+    <a href="#inicio" class="logo" aria-label="CAIDVA - Inicio">
+      <img src="assets/logo-marca.svg" alt="Logo CAIDVA" width="63" height="52">
+      <div class="logo-text">
+        <span class="logo-name">CAIDVA</span>
+        <span class="logo-tagline">Atención integral · Anzoátegui</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" role="navigation" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-link nav-link--active">Inicio</a>
+      <a href="#quienes-somos" class="nav-link">Quiénes somos</a>
+      <a href="#programas" class="nav-link">Programas</a>
+      <a href="#inscripcion" class="nav-link">Inscripción</a>
+      <a href="#ayuda" class="nav-link">Ayuda</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn-accessibility" data-toggle-contrast aria-label="Activar modo de alto contraste">
+        <img src="assets/icon-accessibility.svg" alt="" aria-hidden="true">
+        <span>Accesibilidad</span>
+      </button>
+      <a href="#contacto" class="btn btn-primary">
+        Contáctanos
+        <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true" style="filter: brightness(0) invert(1);">
+      </a>
+    </div>
+
+    <div class="nav-mobile">
+      <button class="btn-accessibility" data-toggle-contrast aria-label="Activar modo de alto contraste" style="padding: 12px;">
+        <img src="assets/icon-accessibility.svg" alt="" aria-hidden="true">
+      </button>
+      <button class="btn-menu" aria-label="Abrir menú">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Drawer Backdrop -->
+  <div class="drawer-backdrop" aria-hidden="true"></div>
+
+  <!-- Drawer Menu -->
+  <nav class="drawer" role="navigation" aria-label="Menú móvil" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="logo-name" style="font-size:24px;">CAIDVA</span>
+      <button class="drawer-close" aria-label="Cerrar menú">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-nav">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#quienes-somos" class="nav-link">Quiénes somos</a>
+      <a href="#programas" class="nav-link">Programas</a>
+      <a href="#inscripcion" class="nav-link">Inscripción</a>
+      <a href="#ayuda" class="nav-link">Ayuda</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+    </div>
+    <div class="drawer-actions">
+      <button class="btn-accessibility" data-toggle-contrast aria-label="Activar modo de alto contraste">
+        <img src="assets/icon-accessibility.svg" alt="" aria-hidden="true">
+        <span>Accesibilidad</span>
+      </button>
+      <a href="#contacto" class="btn btn-primary btn-full">
+        Contáctanos
+        <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true" style="filter: brightness(0) invert(1);">
+      </a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ======== HERO ======== -->
+    <section id="inicio" class="hero" aria-label="Inicio">
+      <div class="hero-card">
+        <div class="hero-row">
+          <div class="hero-text">
+            <span class="chip chip-brand">EDUCACIÓN ESPECIAL · BARCELONA, ANZOÁTEGUI</span>
+            <h1 class="h1">Atención integral para la persona con discapacidad visual</h1>
+            <p class="body-l" style="color: var(--text-on-brand);">Educación especial, formación y actividades de inclusión para niños, jóvenes y adultos ciegos o con baja visión en Anzoátegui.</p>
+            <div class="hero-buttons">
+              <a href="#contacto" class="btn btn-accent">
+                Contáctanos
+                <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true">
+              </a>
+              <a href="#programas" class="btn btn-outline-white">
+                Conoce los programas
+                <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true" style="filter: brightness(0) invert(1);">
+              </a>
+            </div>
+          </div>
+          <div class="hero-collage">
+            <div class="hero-photo hero-photo--main">
+              <img src="assets/logo-marca.svg" alt="" style="width:68px;height:56px;">
+              <span class="small">FOTO · caidvaventura.jpg</span>
+            </div>
+            <div class="hero-collage-row">
+              <div class="hero-logo-tile">
+                <div class="logo">
+                  <img src="assets/logo-marca.svg" alt="CAIDVA" width="63" height="52">
+                  <div class="logo-text">
+                    <span class="logo-name">CAIDVA</span>
+                    <span class="logo-tagline">Atención integral · Anzoátegui</span>
+                  </div>
+                </div>
+              </div>
+              <div class="hero-photo hero-photo--small">
+                <img src="assets/logo-marca.svg" alt="" style="width:68px;height:56px;">
+                <span class="small">FOTO · showdown_mesa.jpg</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-datos" role="list" aria-label="Datos del centro">
+          <div class="dato-item" role="listitem">
+            <div class="icon-tile"><img src="assets/icon-map-pin.svg" alt="" aria-hidden="true"></div>
+            <div class="dato-textos">
+              <span class="label">Barcelona</span>
+              <span class="small-white">Estado Anzoátegui</span>
+            </div>
+          </div>
+          <div class="dato-item" role="listitem">
+            <div class="icon-tile"><img src="assets/icon-clock.svg" alt="" aria-hidden="true"></div>
+            <div class="dato-textos">
+              <span class="label">Lunes a viernes</span>
+              <span class="small-white">8:00 a. m. – 12:00 m.</span>
+            </div>
+          </div>
+          <div class="dato-item" role="listitem">
+            <div class="icon-tile"><img src="assets/icon-users.svg" alt="" aria-hidden="true"></div>
+            <div class="dato-textos">
+              <span class="label">Niños, jóvenes y adultos</span>
+              <span class="small-white">Ciegos o con baja visión</span>
+            </div>
+          </div>
+          <div class="dato-item" role="listitem">
+            <div class="icon-tile"><img src="assets/icon-book-open.svg" alt="" aria-hidden="true"></div>
+            <div class="dato-textos">
+              <span class="label">Adscrito al MPPE</span>
+              <span class="small-white">Educación especial</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== QUIÉNES SOMOS ======== -->
+    <section id="quienes-somos" class="section" aria-label="Quiénes somos">
+      <div class="quienes-row">
+        <div class="quienes-text">
+          <span class="eyebrow">QUIÉNES SOMOS</span>
+          <h2 class="h2">Un centro hecho para la autonomía y la inclusión</h2>
+          <p class="body-l">CAIDVA es una institución de educación especial ubicada en Barcelona, Anzoátegui, que brinda atención educativa integral a niños, jóvenes y adultos ciegos o con discapacidad visual.</p>
+          <p class="body">Trabajamos en formación, capacitación e inclusión escolar y laboral, y fortalecemos las actividades de la vida diaria para que cada persona avance con confianza.</p>
+          <button class="btn-listen" aria-label="Escuchar esta sección">
+            <img src="assets/icon-volume.svg" alt="" aria-hidden="true" width="24" height="24">
+            Escuchar
+          </button>
+        </div>
+        <div class="quienes-cards">
+          <div class="mini-card">
+            <div class="icon-tile icon-tile--sm"><img src="assets/icon-heart.svg" alt="" aria-hidden="true"></div>
+            <div class="mini-card-textos">
+              <h3 class="h4">Misión</h3>
+              <p class="body">Brindar atención educativa integral y oportunidades de inclusión a personas con discapacidad visual.</p>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="icon-tile icon-tile--sm"><img src="assets/icon-eye.svg" alt="" aria-hidden="true"></div>
+            <div class="mini-card-textos">
+              <h3 class="h4">Visión</h3>
+              <p class="body">Una comunidad donde las personas ciegas o con baja visión participan con autonomía en la escuela, el trabajo y la vida diaria.</p>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="icon-tile icon-tile--sm"><img src="assets/icon-handshake.svg" alt="" aria-hidden="true"></div>
+            <div class="mini-card-textos">
+              <h3 class="h4">Valores</h3>
+              <p class="body">Inclusión, respeto, autonomía, participación y trabajo en equipo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== A QUIÉN ATENDEMOS ======== -->
+    <section id="atendemos" class="section section--tint" aria-label="A quién atendemos">
+      <div style="display:flex;flex-direction:column;gap:var(--space-48);">
+        <div>
+          <span class="eyebrow">A QUIÉN ATENDEMOS</span>
+          <h2 class="h2" style="margin-top:var(--space-16);">Atención para cada etapa de la vida</h2>
+          <p class="body-l" style="margin-top:var(--space-16);">Personas ciegas o con baja visión, con acompañamiento adaptado a sus necesidades.</p>
+        </div>
+        <div class="cards-row">
+          <div class="card">
+            <div class="icon-tile icon-tile--lg"><img src="assets/icon-sparkles.svg" alt="" aria-hidden="true"></div>
+            <h3 class="h3">Niños</h3>
+            <p class="body">Atención educativa integral y actividades para desarrollar habilidades desde edades tempranas.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile icon-tile--lg"><img src="assets/icon-book-open.svg" alt="" aria-hidden="true"></div>
+            <h3 class="h3">Jóvenes</h3>
+            <p class="body">Formación, apoyo en la inclusión escolar y talleres de expresión como escritura, oratoria y locución.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile icon-tile--lg"><img src="assets/icon-home.svg" alt="" aria-hidden="true"></div>
+            <h3 class="h3">Adultos</h3>
+            <p class="body">Capacitación, inclusión laboral y habilidades para la vida diaria que fortalecen la autonomía.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PROGRAMAS ======== -->
+    <section id="programas" class="section" aria-label="Programas y servicios" style="padding-bottom:var(--space-48);">
+      <div style="display:flex;flex-direction:column;gap:var(--space-48);">
+        <div class="programas-header">
+          <div class="programas-header-text">
+            <span class="eyebrow">PROGRAMAS Y SERVICIOS</span>
+            <h2 class="h2">Todo lo que hacemos para fortalecer la autonomía</h2>
+          </div>
+          <button class="btn-listen" aria-label="Escuchar esta sección">
+            <img src="assets/icon-volume.svg" alt="" aria-hidden="true" width="24" height="24">
+            Escuchar
+          </button>
+        </div>
+
+        <div class="programas-row">
+          <div class="card-programa">
+            <div class="card-programa-top">
+              <span class="numeral">01</span>
+              <div class="icon-tile icon-tile--md"><img src="assets/icon-book-open.svg" alt="" aria-hidden="true"></div>
+            </div>
+            <h3 class="h3">Atención educativa integral</h3>
+            <p class="body">Educación especial para niños, jóvenes y adultos ciegos o con discapacidad visual, con estrategias de inclusión.</p>
+            <ul>
+              <li>Atención para todas las edades</li>
+              <li>Apoyo a la inclusión escolar</li>
+              <li>Formación y capacitación</li>
+            </ul>
+          </div>
+          <div class="card-programa">
+            <div class="card-programa-top">
+              <span class="numeral">02</span>
+              <div class="icon-tile icon-tile--md"><img src="assets/icon-utensils.svg" alt="" aria-hidden="true"></div>
+            </div>
+            <h3 class="h3">Habilidades para la vida diaria</h3>
+            <p class="body">Desarrollamos actividades básicas cotidianas que fomentan la autonomía personal.</p>
+            <ul>
+              <li>Higiene personal</li>
+              <li>Vestido</li>
+              <li>Cuidado del hogar</li>
+              <li>Preparación de alimentos</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="programas-row">
+          <div class="card-programa">
+            <div class="card-programa-top">
+              <span class="numeral">03</span>
+              <div class="icon-tile icon-tile--md"><img src="assets/icon-mic.svg" alt="" aria-hidden="true"></div>
+            </div>
+            <h3 class="h3">Talleres de expresión y apoyo</h3>
+            <p class="body">Espacios formativos para expresarse con confianza y participar activamente.</p>
+            <ul>
+              <li>Escritura</li>
+              <li>Oratoria</li>
+              <li>Locución</li>
+            </ul>
+          </div>
+          <div class="card-programa">
+            <div class="card-programa-top">
+              <span class="numeral">04</span>
+              <div class="icon-tile icon-tile--md"><img src="assets/icon-trophy.svg" alt="" aria-hidden="true"></div>
+            </div>
+            <h3 class="h3">Recreación e integración</h3>
+            <p class="body">Actividades recreativas y deportivas que unen a personas con y sin discapacidad.</p>
+            <ul>
+              <li>Showdown, deporte de mesa a ciegas</li>
+              <li>CAIDVAVENTURA: experiencia sin ver</li>
+              <li>Visitas e integración con la comunidad</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== INCLUSIÓN Y FAMILIAS ======== -->
+    <section id="inclusion" class="section" aria-label="Inclusión y familias" style="padding-top:72px;">
+      <div class="inclusion-row">
+        <div class="inclusion-text">
+          <span class="eyebrow">INCLUSIÓN Y FAMILIAS</span>
+          <h2 class="h2">La inclusión se construye en comunidad</h2>
+          <p class="body-l">Trabajamos junto a las familias, las escuelas, las empresas y la comunidad para que las personas con discapacidad visual participen en todos los espacios.</p>
+        </div>
+        <div class="inclusion-list">
+          <div class="inclusion-item">
+            <div class="check-circle">
+              <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 9 16 18 6"/></svg>
+            </div>
+            <div class="inclusion-item-textos">
+              <h4 class="h4">Inclusión escolar y laboral</h4>
+              <p class="body">Acompañamos a estudiantes y adultos para que participen en la escuela y en el trabajo.</p>
+            </div>
+          </div>
+          <div class="inclusion-item">
+            <div class="check-circle">
+              <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 9 16 18 6"/></svg>
+            </div>
+            <div class="inclusion-item-textos">
+              <h4 class="h4">Actividades de integración</h4>
+              <p class="body">Recreación, deporte y experiencias que acercan a personas con y sin discapacidad.</p>
+            </div>
+          </div>
+          <div class="inclusion-item">
+            <div class="check-circle">
+              <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 9 16 18 6"/></svg>
+            </div>
+            <div class="inclusion-item-textos">
+              <h4 class="h4">Visitas a la institución</h4>
+              <p class="body">Conoce de cerca nuestro trabajo y a las personas que lo hacen posible.</p>
+            </div>
+          </div>
+          <div class="inclusion-item">
+            <div class="check-circle">
+              <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 9 16 18 6"/></svg>
+            </div>
+            <div class="inclusion-item-textos">
+              <h4 class="h4">Orientación para familias y representantes</h4>
+              <p class="body">Información clara para acompañar el proceso de cada estudiante.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== INSCRIPCIÓN ======== -->
+    <section id="inscripcion" class="section" aria-label="Cómo inscribirse">
+      <div style="display:flex;flex-direction:column;gap:var(--space-48);">
+        <div>
+          <span class="eyebrow">CÓMO INSCRIBIRSE</span>
+          <h2 class="h2" style="margin-top:var(--space-16);">Cuatro pasos para comenzar</h2>
+          <p class="body-l" style="margin-top:var(--space-16);">Te acompañamos en cada etapa, con información clara y trato cercano.</p>
+        </div>
+
+        <div class="pasos-row">
+          <div class="paso-card">
+            <div class="paso-num">1</div>
+            <h4 class="h4">Comunícate con nosotros</h4>
+            <p class="body">Llama, escribe por WhatsApp o visítanos en el horario de atención.</p>
+          </div>
+          <div class="paso-card">
+            <div class="paso-num">2</div>
+            <h4 class="h4">Entrevista de orientación</h4>
+            <p class="body">Conversamos con la persona o su familia para conocer sus necesidades.</p>
+          </div>
+          <div class="paso-card">
+            <div class="paso-num">3</div>
+            <h4 class="h4">Entrega de documentos</h4>
+            <p class="body">Te indicamos los requisitos de ingreso según el programa.</p>
+          </div>
+          <div class="paso-card">
+            <div class="paso-num">4</div>
+            <h4 class="h4">Inicio de actividades</h4>
+            <p class="body">Te acompañamos para integrarte a los programas que mejor se adapten.</p>
+          </div>
+        </div>
+
+        <div class="requisitos-bar">
+          <div class="requisitos-bar-text">
+            <h4 class="h4">Requisitos y edades de ingreso</h4>
+            <p class="body">Consulta con el instituto los documentos necesarios y las edades de cada programa.</p>
+          </div>
+          <a href="#contacto" class="btn btn-primary">
+            Quiero inscribirme
+            <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true" style="filter: brightness(0) invert(1);">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CÓMO AYUDAR ======== -->
+    <section id="ayuda" class="section section--tint" aria-label="Cómo ayudar">
+      <div style="display:flex;flex-direction:column;gap:var(--space-48);">
+        <div>
+          <span class="eyebrow">CÓMO AYUDAR</span>
+          <h2 class="h2" style="margin-top:var(--space-16);">Súmate a la inclusión</h2>
+          <p class="body-l" style="margin-top:var(--space-16);">Hay muchas formas de acompañar el trabajo de CAIDVA.</p>
+        </div>
+
+        <div class="ayuda-cards">
+          <div class="card">
+            <div class="icon-tile icon-tile--lg"><img src="assets/icon-heart.svg" alt="" aria-hidden="true"></div>
+            <h3 class="h3">Voluntariado</h3>
+            <p class="body">Comparte tu tiempo y tus talentos en nuestras actividades.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile icon-tile--lg"><img src="assets/icon-handshake.svg" alt="" aria-hidden="true"></div>
+            <h3 class="h3">Donaciones</h3>
+            <p class="body">Aporta materiales y recursos para fortalecer los programas.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile icon-tile--lg"><img src="assets/icon-users.svg" alt="" aria-hidden="true"></div>
+            <h3 class="h3">Alianzas</h3>
+            <p class="body">Empresas, instituciones y organizaciones que quieran sumar inclusión.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile icon-tile--lg"><img src="assets/icon-eye.svg" alt="" aria-hidden="true"></div>
+            <h3 class="h3">Visitas</h3>
+            <p class="body">Conoce el centro y vive de cerca el trabajo que hacemos.</p>
+          </div>
+        </div>
+
+        <div class="ayuda-btn-row">
+          <a href="#contacto" class="btn btn-primary">
+            Quiero ayudar
+            <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true" style="filter: brightness(0) invert(1);">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PREGUNTAS FRECUENTES ======== -->
+    <section id="faq" class="section" aria-label="Preguntas frecuentes">
+      <div class="faq-row">
+        <div class="faq-sidebar">
+          <span class="eyebrow">PREGUNTAS FRECUENTES</span>
+          <h2 class="h2">Resolvemos tus dudas</h2>
+          <p class="body-l">Si no encuentras lo que buscas, escríbenos o llámanos.</p>
+          <a href="#contacto" class="btn btn-outline">
+            Escríbenos por WhatsApp
+            <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true">
+          </a>
+        </div>
+        <div class="faq-list" role="list">
+          <div class="faq-item active" role="listitem">
+            <div class="faq-question">
+              <h4 class="h4">¿A quiénes atiende CAIDVA?</h4>
+              <div class="faq-toggle">
+                <img src="assets/icon-minus.svg" alt="" aria-hidden="true" class="faq-icon-minus">
+                <img src="assets/icon-plus.svg" alt="" aria-hidden="true" class="faq-icon-plus" style="display:none;">
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p class="body">A niños, jóvenes y adultos ciegos o con discapacidad visual en Anzoátegui.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <div class="faq-question">
+              <h4 class="h4">¿Cuál es el horario de atención?</h4>
+              <div class="faq-toggle">
+                <img src="assets/icon-minus.svg" alt="" aria-hidden="true" class="faq-icon-minus" style="display:none;">
+                <img src="assets/icon-plus.svg" alt="" aria-hidden="true" class="faq-icon-plus">
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p class="body">Lunes a viernes de 8:00 a. m. a 12:00 m.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <div class="faq-question">
+              <h4 class="h4">¿Qué actividades se realizan?</h4>
+              <div class="faq-toggle">
+                <img src="assets/icon-minus.svg" alt="" aria-hidden="true" class="faq-icon-minus" style="display:none;">
+                <img src="assets/icon-plus.svg" alt="" aria-hidden="true" class="faq-icon-plus">
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p class="body">Atención educativa integral, habilidades para la vida diaria, talleres de expresión, recreación y deporte adaptado como el Showdown.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <div class="faq-question">
+              <h4 class="h4">¿Cómo puedo inscribirme o inscribir a un familiar?</h4>
+              <div class="faq-toggle">
+                <img src="assets/icon-minus.svg" alt="" aria-hidden="true" class="faq-icon-minus" style="display:none;">
+                <img src="assets/icon-plus.svg" alt="" aria-hidden="true" class="faq-icon-plus">
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p class="body">Comunícate con nosotros por teléfono, WhatsApp o visítanos. Te guiaremos en la entrevista de orientación y los documentos necesarios.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <div class="faq-question">
+              <h4 class="h4">¿Cómo puedo ayudar como voluntario o aliado?</h4>
+              <div class="faq-toggle">
+                <img src="assets/icon-minus.svg" alt="" aria-hidden="true" class="faq-icon-minus" style="display:none;">
+                <img src="assets/icon-plus.svg" alt="" aria-hidden="true" class="faq-icon-plus">
+              </div>
+            </div>
+            <div class="faq-answer">
+              <p class="body">Escríbenos por WhatsApp o llámanos para conocer las formas de colaborar: voluntariado, donaciones, alianzas o visitas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CONTACTO ======== -->
+    <section id="contacto" class="contacto" aria-label="Contacto">
+      <div class="contacto-card">
+        <div class="contacto-row">
+          <div class="contacto-info">
+            <span class="chip chip-brand">CONTACTO Y UBICACIÓN</span>
+            <h2 class="h2" style="color:var(--text-on-brand);">Estamos para ayudarte</h2>
+            <p class="body-l" style="color:var(--text-on-brand);">Elige el medio que te resulte más cómodo: llamada, WhatsApp, correo, visita o formulario.</p>
+
+            <div class="contacto-fila">
+              <div class="icon-tile icon-tile--sm icon-tile--round"><img src="assets/icon-map-pin.svg" alt="" aria-hidden="true"></div>
+              <div class="contacto-fila-textos">
+                <span class="eyebrow">DIRECCIÓN</span>
+                <span class="body-bold">Barcelona, estado Anzoátegui · dirección exacta por confirmar</span>
+              </div>
+            </div>
+            <div class="contacto-fila">
+              <div class="icon-tile icon-tile--sm icon-tile--round"><img src="assets/icon-phone.svg" alt="" aria-hidden="true"></div>
+              <div class="contacto-fila-textos">
+                <span class="eyebrow">TELÉFONO</span>
+                <span class="body-bold">Número por confirmar</span>
+              </div>
+            </div>
+            <div class="contacto-fila">
+              <div class="icon-tile icon-tile--sm icon-tile--round"><img src="assets/icon-message-circle.svg" alt="" aria-hidden="true"></div>
+              <div class="contacto-fila-textos">
+                <span class="eyebrow">WHATSAPP</span>
+                <span class="body-bold">Número por confirmar</span>
+              </div>
+            </div>
+            <div class="contacto-fila">
+              <div class="icon-tile icon-tile--sm icon-tile--round"><img src="assets/icon-clock.svg" alt="" aria-hidden="true"></div>
+              <div class="contacto-fila-textos">
+                <span class="eyebrow">HORARIO</span>
+                <span class="body-bold">Lunes a viernes · 8:00 a. m. – 12:00 m.</span>
+              </div>
+            </div>
+            <div class="contacto-fila">
+              <div class="icon-tile icon-tile--sm icon-tile--round"><img src="assets/icon-instagram.svg" alt="" aria-hidden="true"></div>
+              <div class="contacto-fila-textos">
+                <span class="eyebrow">INSTAGRAM</span>
+                <span class="body-bold">@caidva.oficial</span>
+              </div>
+            </div>
+
+            <div class="mapa-placeholder">
+              <img src="assets/logo-marca.svg" alt="" style="width:68px;height:56px;">
+              <span class="small">MAPA · Barcelona, Anzoátegui</span>
+            </div>
+
+            <p class="body" style="color:var(--text-on-brand);">Cómo llegar: indicaciones con puntos de referencia y transporte público, descritas en texto (por confirmar con el instituto).</p>
+          </div>
+
+          <div class="formulario">
+            <h3 class="h3">Escríbenos</h3>
+            <form>
+              <div class="campo">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                <span class="hint">Campo obligatorio</span>
+              </div>
+              <div class="campo" style="margin-top:var(--space-20);">
+                <label for="contacto-pref">¿Cómo prefieres que te contactemos?</label>
+                <input type="text" id="contacto-pref" name="contacto_pref" placeholder="Teléfono, WhatsApp o correo" required>
+                <span class="hint">Campo obligatorio</span>
+              </div>
+              <div class="campo" style="margin-top:var(--space-20);">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos cómo podemos ayudarte" required></textarea>
+                <span class="hint">Campo obligatorio</span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" style="margin-top:var(--space-20);">
+                Enviar mensaje
+                <img src="assets/icon-arrow-right.svg" alt="" class="icon" aria-hidden="true" style="filter: brightness(0) invert(1);">
+              </button>
+            </form>
+            <p class="small">¿Prefieres no usar el formulario? Llámanos o escríbenos por WhatsApp: también te atendemos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-row">
+      <div class="footer-marca">
+        <div class="footer-logo-tile">
+          <div class="logo">
+            <img src="assets/logo-marca.svg" alt="CAIDVA" width="63" height="52">
+            <div class="logo-text">
+              <span class="logo-name">CAIDVA</span>
+              <span class="logo-tagline">Atención integral · Anzoátegui</span>
+            </div>
+          </div>
+        </div>
+        <p class="body" style="color:var(--text-on-brand);">Centro de Atención Integral para la Persona con Discapacidad Visual · Anzoátegui. Adscrito al MPPE.</p>
+      </div>
+
+      <div class="footer-nav">
+        <span class="eyebrow">NAVEGACIÓN</span>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes somos</a>
+        <a href="#programas">Programas</a>
+        <a href="#inscripcion">Inscripción</a>
+        <a href="#ayuda">Ayuda</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+    </div>
+
+    <div class="footer-copyright">
+      <span>© 2026 CAIDVA. Todos los derechos reservados.</span>
+      <span>Sitio diseñado por IC</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
